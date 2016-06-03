@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;同时具备温度，湿度，光照强度，二氧化碳浓度等环境参数的实时监测功能；  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;配有移动侦测的图片监控系统；  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;利用太阳能电池供电，充分利用资源，节能环保；  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;可选用GPRS或WIFI传输数据到手机微信终端，实时了解环境参数的变化，及时作出应对解决方案；  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;可选用GPRS或WIFI传输数据到手机微信终端，实时了解环境参数的变化，作出应对方案；  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;可扩展其他传感器等其他功能。 
 ### 产品展示_智慧工业类
 产品概念：  
@@ -20,14 +20,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;方便应用于电力、环保监测、车载、水利、金融、路灯监控、热力管网、煤矿、油田等行业；  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;产品设计符合工业级标准，内嵌TCP/IP协议栈，实现用户设备到数据中心远程透明数据通信；  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;免费的物联网云平台支持，提供更多的方便。  
-#### 产品展示_智能家居类
+##### 产品展示_智能家居类
 产品概念：  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;智能家居的背景下的家居安防监控业务是结合传统通信技术与物联网技术的智能信息化产品，可以通过手机客户端，主要提供安防告警、视频监控等功能，全方位优化生活方式和居住环境，满足用户对智能家居现代生活的需求。  
 具体产品配置_安防监控设备介绍：  
-高清无线摄像头：手机APP远程控制270°旋转；  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;高清无线摄像头：手机APP远程控制270°旋转；  
                 WIFI无线连接，可拍照、录像、双向录音；  
                 具红外夜视、防盗报警功能。  
-门禁感应器：门窗开关可配合手机APP实时反馈 ；  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;门禁感应器：门窗开关可配合手机APP实时反馈 ；  
             配合无线摄像头捕捉拍照，发送手机报警。  
-动态感应器：红外探测发现可疑人物；  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;动态感应器：红外探测发现可疑人物；  
             配合无线摄像头捕捉拍照，发送手机报警。  
